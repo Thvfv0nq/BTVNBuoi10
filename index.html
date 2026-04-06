@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Danh sách sinh viên</title>
+
+    <style>
+        body { font-family: Arial; padding: 20px; }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #333;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+<h2>Danh sách sinh viên</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Họ tên</th>
+            <th>MSV</th>
+            <th>Khoa</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+<script src="script.js" defer></script>
+
+</body>
+</html>
